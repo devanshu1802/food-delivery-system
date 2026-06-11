@@ -1,0 +1,14 @@
+
+*.class
+
+/bin/
+/target/
+
+/reports/
+
+.idea/
+*.iml
+.vscode/
+
+.DS_Store
+Thumbs.db
